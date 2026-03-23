@@ -1,0 +1,72 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{3C2B8A64-014D-3FC2-B02F-23A091692A49}"
+	ProjectSection(ProjectDependencies) = postProject
+		{61B35929-E284-3671-8F40-BE669D7C6BC0} = {61B35929-E284-3671-8F40-BE669D7C6BC0}
+		{AB0A4DCE-702E-3D35-A1E4-67B4A1718B8A} = {AB0A4DCE-702E-3D35-A1E4-67B4A1718B8A}
+		{9A044CA8-05BF-3874-86C3-3C96194CA719} = {9A044CA8-05BF-3874-86C3-3C96194CA719}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DataLayerPlugin", "src\plugin\DataLayerPlugin.vcxproj", "{61B35929-E284-3671-8F40-BE669D7C6BC0}"
+	ProjectSection(ProjectDependencies) = postProject
+		{9A044CA8-05BF-3874-86C3-3C96194CA719} = {9A044CA8-05BF-3874-86C3-3C96194CA719}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DataLayerPlugin_executable", "src\executable\DataLayerPlugin_executable.vcxproj", "{AB0A4DCE-702E-3D35-A1E4-67B4A1718B8A}"
+	ProjectSection(ProjectDependencies) = postProject
+		{61B35929-E284-3671-8F40-BE669D7C6BC0} = {61B35929-E284-3671-8F40-BE669D7C6BC0}
+		{9A044CA8-05BF-3874-86C3-3C96194CA719} = {9A044CA8-05BF-3874-86C3-3C96194CA719}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "INSTALL", "INSTALL.vcxproj", "{E7EAB1C2-7F05-3246-B9D7-F80CB1E9733E}"
+	ProjectSection(ProjectDependencies) = postProject
+		{3C2B8A64-014D-3FC2-B02F-23A091692A49} = {3C2B8A64-014D-3FC2-B02F-23A091692A49}
+		{9A044CA8-05BF-3874-86C3-3C96194CA719} = {9A044CA8-05BF-3874-86C3-3C96194CA719}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "ZERO_CHECK.vcxproj", "{9A044CA8-05BF-3874-86C3-3C96194CA719}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+		Profiling|x64 = Profiling|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3C2B8A64-014D-3FC2-B02F-23A091692A49}.Debug|x64.ActiveCfg = Debug|x64
+		{3C2B8A64-014D-3FC2-B02F-23A091692A49}.Debug|x64.Build.0 = Debug|x64
+		{3C2B8A64-014D-3FC2-B02F-23A091692A49}.Release|x64.ActiveCfg = Release|x64
+		{3C2B8A64-014D-3FC2-B02F-23A091692A49}.Release|x64.Build.0 = Release|x64
+		{3C2B8A64-014D-3FC2-B02F-23A091692A49}.Profiling|x64.ActiveCfg = Profiling|x64
+		{3C2B8A64-014D-3FC2-B02F-23A091692A49}.Profiling|x64.Build.0 = Profiling|x64
+		{61B35929-E284-3671-8F40-BE669D7C6BC0}.Debug|x64.ActiveCfg = Debug|x64
+		{61B35929-E284-3671-8F40-BE669D7C6BC0}.Debug|x64.Build.0 = Debug|x64
+		{61B35929-E284-3671-8F40-BE669D7C6BC0}.Release|x64.ActiveCfg = Release|x64
+		{61B35929-E284-3671-8F40-BE669D7C6BC0}.Release|x64.Build.0 = Release|x64
+		{61B35929-E284-3671-8F40-BE669D7C6BC0}.Profiling|x64.ActiveCfg = Profiling|x64
+		{61B35929-E284-3671-8F40-BE669D7C6BC0}.Profiling|x64.Build.0 = Profiling|x64
+		{AB0A4DCE-702E-3D35-A1E4-67B4A1718B8A}.Debug|x64.ActiveCfg = Debug|x64
+		{AB0A4DCE-702E-3D35-A1E4-67B4A1718B8A}.Debug|x64.Build.0 = Debug|x64
+		{AB0A4DCE-702E-3D35-A1E4-67B4A1718B8A}.Release|x64.ActiveCfg = Release|x64
+		{AB0A4DCE-702E-3D35-A1E4-67B4A1718B8A}.Release|x64.Build.0 = Release|x64
+		{AB0A4DCE-702E-3D35-A1E4-67B4A1718B8A}.Profiling|x64.ActiveCfg = Profiling|x64
+		{AB0A4DCE-702E-3D35-A1E4-67B4A1718B8A}.Profiling|x64.Build.0 = Profiling|x64
+		{E7EAB1C2-7F05-3246-B9D7-F80CB1E9733E}.Debug|x64.ActiveCfg = Debug|x64
+		{E7EAB1C2-7F05-3246-B9D7-F80CB1E9733E}.Release|x64.ActiveCfg = Release|x64
+		{E7EAB1C2-7F05-3246-B9D7-F80CB1E9733E}.Profiling|x64.ActiveCfg = Profiling|x64
+		{9A044CA8-05BF-3874-86C3-3C96194CA719}.Debug|x64.ActiveCfg = Debug|x64
+		{9A044CA8-05BF-3874-86C3-3C96194CA719}.Debug|x64.Build.0 = Debug|x64
+		{9A044CA8-05BF-3874-86C3-3C96194CA719}.Release|x64.ActiveCfg = Release|x64
+		{9A044CA8-05BF-3874-86C3-3C96194CA719}.Release|x64.Build.0 = Release|x64
+		{9A044CA8-05BF-3874-86C3-3C96194CA719}.Profiling|x64.ActiveCfg = Profiling|x64
+		{9A044CA8-05BF-3874-86C3-3C96194CA719}.Profiling|x64.Build.0 = Profiling|x64
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5482EF38-FD77-35AE-817D-C2A155172A3B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

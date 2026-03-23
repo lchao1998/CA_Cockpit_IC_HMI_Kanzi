@@ -1,0 +1,362 @@
+﻿Files:
+PropertyTypeLibrary/BlendOffset
+PropertyTypeLibrary/CubemapColor
+PropertyTypeLibrary/Gauge.NewPropertyType
+PropertyTypeLibrary/Gauge.speed
+PropertyTypeLibrary/Gauge.SpeedDigitStatus
+PropertyTypeLibrary/Gauge.SpeedNumber
+PropertyTypeLibrary/Gauge.TacheDigitStatus
+PropertyTypeLibrary/Gauge.TacheNumber
+PropertyTypeLibrary/Gauge.Tachspeed
+PropertyTypeLibrary/grow2
+PropertyTypeLibrary/offset
+PropertyTypeLibrary/smoothing
+PropertyTypeLibrary/Texture2
+PropertyTypeLibrary/TextureBg
+PropertyTypeLibrary/TextureCube
+PropertyTypeLibrary/TextureFg
+PropertyTypeLibrary/TAG_PROPERTY_TYPE_Transparent
+Animation Clips/TachSpeedMeter Shake
+Screens/Screen/RootPage/RootNode
+Screens/Screen/<ResourceDictionaryInNode>
+Screens/Screen/RootPage
+Screens/Screen
+Material Types/VertexPhong
+Material Types/VertexPhongCube
+Material Types/VertexPhongMorph
+Material Types/VertexPhongSkinned
+Material Types/VertexPhongTextured
+Material Types/VertexPhongTexturedCube
+Material Types/VertexPhongTexturedMorph
+Material Types/VertexPhongTexturedSkinned
+Material Types/ColorTexture
+Material Types/DefaultBlit
+Material Types/FontDefault
+Material Types/MaskTexture
+Material Types/SweepTextures
+Material Types/Textured
+Material Types/VertexPhongTextured_Speed
+Material Types/TexturedMirror
+Material Types/glow2
+Material Types/FragmentPhongTextured
+Materials/VertexPhongMaterial
+Materials/VertexPhongCubeMaterial
+Materials/VertexPhongMorphMaterial
+Materials/VertexPhongSkinnedMaterial
+Materials/VertexPhongTexturedMaterial
+Materials/VertexPhongTexturedCubeMaterial
+Materials/VertexPhongTexturedMorphMaterial
+Materials/VertexPhongTexturedSkinnedMaterial
+Materials/ColorTextureMaterial
+Materials/DefaultBlitMaterial
+Materials/FontDefaultMaterial
+Materials/MaskTextureMaterial
+Materials/SweepTexturesMaterial
+Materials/TexturedMaterial
+Materials/Material 27
+Materials/Material 26sf
+Materials/Material 27_1
+Materials/Material 26
+Materials/VertexPhongTextured_1Material
+Materials/TexturedMirrorMaterial
+Materials/Shadow
+Materials/CarBlack
+Materials/CarRim
+Materials/CarTire
+Materials/CarMainBody
+Materials/CarTaillight
+Materials/CarInterior
+Materials/CarLicense
+Materials/CarWindow
+Materials/CarHeadlight
+Materials/CarChrome
+Materials/glow2Material
+Materials/FragmentPhongTexturedMaterial
+Brushes/DefaultBackground
+Brushes/Color Brush Black
+Brushes/Material Brush
+Brushes/Material Brush_1
+Mesh Data/SpeedMeter_Bar
+Mesh Data/SpeedMeter_Bg
+Mesh Data/TachSpeedMeter_Bar
+Mesh Data/TachSpeedMeter_Bg
+Mesh Data/Shadowplane
+Mesh Data/Car_Bottom
+Mesh Data/Car_Wheels
+Mesh Data/Car_Grill
+Mesh Data/CarBadge
+Mesh Data/Car_Taillights
+Mesh Data/Car_Interior
+Mesh Data/Car_Windows
+Mesh Data/Car_HeadlightsGlass
+Mesh Data/Car_Bumper
+Mesh Data/CarBody
+Mesh Data/CarFrontLampBase
+Prefabs/SpeedMeter/SpeedMeter/RootNode/SpeedMeter/SpeedMeter_Bg_1
+Prefabs/SpeedMeter/SpeedMeter/RootNode/SpeedMeter/SpeedMeter_Bar
+Prefabs/SpeedMeter/SpeedMeter/RootNode/SpeedMeter/SpeedMeter_Bg
+Prefabs/SpeedMeter/SpeedMeter/RootNode/SpeedMeter
+Prefabs/SpeedMeter/SpeedMeter/RootNode
+Prefabs/SpeedMeter/SpeedMeter/Camera
+Prefabs/SpeedMeter/SpeedMeter
+Prefabs/TachMeter/TachMeter/RootNode/TachSpeedMeter/TachSpeedMeter_Bg_2
+Prefabs/TachMeter/TachMeter/RootNode/TachSpeedMeter/TachSpeedMeter_Bar
+Prefabs/TachMeter/TachMeter/RootNode/TachSpeedMeter/TachSpeedMeter_Bg
+Prefabs/TachMeter/TachMeter/RootNode/TachSpeedMeter
+Prefabs/TachMeter/TachMeter/RootNode
+Prefabs/TachMeter/TachMeter/Camera
+Prefabs/TachMeter/TachMeter
+Prefabs/SpeedNumNode/SpeedNumNode/SpeedValue/Stack Layout 2D/Image_SpeedNum_Hundreds_Place
+Prefabs/SpeedNumNode/SpeedNumNode/SpeedValue/Stack Layout 2D/Image_SpeedNum_Tens_Place
+Prefabs/SpeedNumNode/SpeedNumNode/SpeedValue/Stack Layout 2D/Image_SpeedNum_Unit_Place
+Prefabs/SpeedNumNode/SpeedNumNode/SpeedValue/Stack Layout 2D
+Prefabs/SpeedNumNode/SpeedNumNode/SpeedValue
+Prefabs/SpeedNumNode/SpeedNumNode/SpeedMirror
+Prefabs/SpeedNumNode/SpeedNumNode/km_h
+Prefabs/SpeedNumNode/SpeedNumNode
+Prefabs/TacheNumNode/TacheNumNode/TacheValue/Stack Layout 2D/Image_Tache_Unit_Place
+Prefabs/TacheNumNode/TacheNumNode/TacheValue/Stack Layout 2D/Image_Tache_Dot_Place
+Prefabs/TacheNumNode/TacheNumNode/TacheValue/Stack Layout 2D/Image_Tache_Decimal_Place
+Prefabs/TacheNumNode/TacheNumNode/TacheValue/Stack Layout 2D
+Prefabs/TacheNumNode/TacheNumNode/TacheValue
+Prefabs/TacheNumNode/TacheNumNode/TacheMirror
+Prefabs/TacheNumNode/TacheNumNode/rpm
+Prefabs/TacheNumNode/TacheNumNode
+Prefabs/RootNode/RootNode/Viewport 2D_SpeedMeter/left_line
+Prefabs/RootNode/RootNode/Viewport 2D_SpeedMeter/SpeedMeter
+Prefabs/RootNode/RootNode/Viewport 2D_SpeedMeter/SpeedNumNode
+Prefabs/RootNode/RootNode/Viewport 2D_TacheMeter/right_line
+Prefabs/RootNode/RootNode/Viewport 2D_TacheMeter/TachMeter
+Prefabs/RootNode/RootNode/Viewport 2D_TacheMeter/TacheNumNode
+Prefabs/RootNode/RootNode/Viewport 2D_SpeedMeter
+Prefabs/RootNode/RootNode/Viewport 2D_TacheMeter
+Prefabs/RootNode/RootNode
+Prefabs/Prefab_Image_SpeedNum/Prefab_Image_SpeedNum
+Prefabs/Prefab_Image_Dot/Prefab_Image_Dot
+Prefabs/Prefab_Image_TacheNum/Prefab_Image_TacheNum
+Prefabs/particle/particle/RootNode/Shadowplane
+Prefabs/particle/particle/RootNode
+Prefabs/particle/particle
+Prefabs/SpeedMeter
+Prefabs/TachMeter
+Prefabs/SpeedNumNode
+Prefabs/TacheNumNode
+Prefabs/RootNode
+Prefabs/Prefab_Image_SpeedNum
+Prefabs/Prefab_Image_Dot
+Prefabs/Prefab_Image_TacheNum
+Prefabs/particle
+Animation Data/TachSpeedMeterBack
+Animation Data/VehicleSpeedMeter
+Animation Data/VehicleSpeedMeterBack
+Animation Data/TachSpeedMeter
+Animation Data/Node3D.RenderTransformation - ROTATION_X_1
+Animation Data/Node3D.RenderTransformation - ROTATION_Y_1
+Animation Data/Node3D.RenderTransformation - ROTATION_Z
+Page Transitions/Default Transitions
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posX_128x128.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posX_64x64.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posX_32x32.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posX_16x16.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posX_8x8.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posX_4x4.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posX_2x2.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posX_1x1.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negX_128x128.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negX_64x64.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negX_32x32.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negX_16x16.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negX_8x8.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negX_4x4.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negX_2x2.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negX_1x1.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posY_128x128.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posY_64x64.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posY_32x32.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posY_16x16.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posY_8x8.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posY_4x4.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posY_2x2.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posY_1x1.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negY_128x128.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negY_64x64.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negY_32x32.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negY_16x16.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negY_8x8.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negY_4x4.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negY_2x2.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negY_1x1.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posZ_128x128.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posZ_64x64.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posZ_32x32.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posZ_16x16.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posZ_8x8.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posZ_4x4.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posZ_2x2.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds posZ_1x1.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negZ_128x128.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negZ_64x64.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negZ_32x32.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negZ_16x16.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negZ_8x8.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negZ_4x4.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negZ_2x2.png
+Resource Files/Images/cubemaps/mipmaps/DefaultCubeMap.dds negZ_1x1.png
+Resource Files/Images/cubemaps/DefaultCubeMap.dds posX.png
+Resource Files/Images/cubemaps/DefaultCubeMap.dds negX.png
+Resource Files/Images/cubemaps/DefaultCubeMap.dds posY.png
+Resource Files/Images/cubemaps/DefaultCubeMap.dds negY.png
+Resource Files/Images/cubemaps/DefaultCubeMap.dds posZ.png
+Resource Files/Images/cubemaps/DefaultCubeMap.dds negZ.png
+Resource Files/Images/mipmaps/DefaultTextureImage_512x512.png
+Resource Files/Images/mipmaps/DefaultTextureImage_256x256.png
+Resource Files/Images/mipmaps/DefaultTextureImage_128x128.png
+Resource Files/Images/mipmaps/DefaultTextureImage_64x64.png
+Resource Files/Images/mipmaps/DefaultTextureImage_32x32.png
+Resource Files/Images/mipmaps/DefaultTextureImage_16x16.png
+Resource Files/Images/mipmaps/DefaultTextureImage_8x8.png
+Resource Files/Images/mipmaps/DefaultTextureImage_4x4.png
+Resource Files/Images/mipmaps/DefaultTextureImage_2x2.png
+Resource Files/Images/mipmaps/DefaultTextureImage_1x1.png
+Resource Files/Images/mipmaps/Speed_Bg_512x512.png
+Resource Files/Images/mipmaps/Speed_Bg_256x256.png
+Resource Files/Images/mipmaps/Speed_Bg_128x128.png
+Resource Files/Images/mipmaps/Speed_Bg_64x64.png
+Resource Files/Images/mipmaps/Speed_Bg_32x32.png
+Resource Files/Images/mipmaps/Speed_Bg_16x16.png
+Resource Files/Images/mipmaps/Speed_Bg_8x8.png
+Resource Files/Images/mipmaps/Speed_Bg_4x4.png
+Resource Files/Images/mipmaps/Speed_Bg_2x2.png
+Resource Files/Images/mipmaps/Speed_Bg_1x1.png
+Resource Files/Images/mipmaps/TachSpeed_Bg_512x512.png
+Resource Files/Images/mipmaps/TachSpeed_Bg_256x256.png
+Resource Files/Images/mipmaps/TachSpeed_Bg_128x128.png
+Resource Files/Images/mipmaps/TachSpeed_Bg_64x64.png
+Resource Files/Images/mipmaps/TachSpeed_Bg_32x32.png
+Resource Files/Images/mipmaps/TachSpeed_Bg_16x16.png
+Resource Files/Images/mipmaps/TachSpeed_Bg_8x8.png
+Resource Files/Images/mipmaps/TachSpeed_Bg_4x4.png
+Resource Files/Images/mipmaps/TachSpeed_Bg_2x2.png
+Resource Files/Images/mipmaps/TachSpeed_Bg_1x1.png
+Resource Files/Images/mipmaps/进度条_Bg_64x512.png
+Resource Files/Images/mipmaps/进度条_Bg_32x256.png
+Resource Files/Images/mipmaps/进度条_Bg_16x128.png
+Resource Files/Images/mipmaps/进度条_Bg_8x64.png
+Resource Files/Images/mipmaps/进度条_Bg_4x32.png
+Resource Files/Images/mipmaps/进度条_Bg_2x16.png
+Resource Files/Images/mipmaps/进度条_Bg_1x8.png
+Resource Files/Images/mipmaps/进度条_Bg_1x4.png
+Resource Files/Images/mipmaps/进度条_Bg_1x2.png
+Resource Files/Images/mipmaps/进度条_Bg_1x1.png
+Resource Files/Images/mipmaps/360Car_Tire_1024x1024.png
+Resource Files/Images/mipmaps/360Car_Tire_512x512.png
+Resource Files/Images/mipmaps/360Car_Tire_256x256.png
+Resource Files/Images/mipmaps/360Car_Tire_128x128.png
+Resource Files/Images/mipmaps/360Car_Tire_64x64.png
+Resource Files/Images/mipmaps/360Car_Tire_32x32.png
+Resource Files/Images/mipmaps/360Car_Tire_16x16.png
+Resource Files/Images/mipmaps/360Car_Tire_8x8.png
+Resource Files/Images/mipmaps/360Car_Tire_4x4.png
+Resource Files/Images/mipmaps/360Car_Tire_2x2.png
+Resource Files/Images/mipmaps/360Car_Tire_1x1.png
+Resource Files/Images/mipmaps/360Car_Wheel_512x512.png
+Resource Files/Images/mipmaps/360Car_Wheel_256x256.png
+Resource Files/Images/mipmaps/360Car_Wheel_128x128.png
+Resource Files/Images/mipmaps/360Car_Wheel_64x64.png
+Resource Files/Images/mipmaps/360Car_Wheel_32x32.png
+Resource Files/Images/mipmaps/360Car_Wheel_16x16.png
+Resource Files/Images/mipmaps/360Car_Wheel_8x8.png
+Resource Files/Images/mipmaps/360Car_Wheel_4x4.png
+Resource Files/Images/mipmaps/360Car_Wheel_2x2.png
+Resource Files/Images/mipmaps/360Car_Wheel_1x1.png
+Resource Files/Images/mipmaps/CarBodyShape_1024x1024.png
+Resource Files/Images/mipmaps/CarBodyShape_512x512.png
+Resource Files/Images/mipmaps/CarBodyShape_256x256.png
+Resource Files/Images/mipmaps/CarBodyShape_128x128.png
+Resource Files/Images/mipmaps/CarBodyShape_64x64.png
+Resource Files/Images/mipmaps/CarBodyShape_32x32.png
+Resource Files/Images/mipmaps/CarBodyShape_16x16.png
+Resource Files/Images/mipmaps/CarBodyShape_8x8.png
+Resource Files/Images/mipmaps/CarBodyShape_4x4.png
+Resource Files/Images/mipmaps/CarBodyShape_2x2.png
+Resource Files/Images/mipmaps/CarBodyShape_1x1.png
+Resource Files/Images/mipmaps/CarShadowGroundA_512x1024.png
+Resource Files/Images/mipmaps/CarShadowGroundA_256x512.png
+Resource Files/Images/mipmaps/CarShadowGroundA_128x256.png
+Resource Files/Images/mipmaps/CarShadowGroundA_64x128.png
+Resource Files/Images/mipmaps/CarShadowGroundA_32x64.png
+Resource Files/Images/mipmaps/CarShadowGroundA_16x32.png
+Resource Files/Images/mipmaps/CarShadowGroundA_8x16.png
+Resource Files/Images/mipmaps/CarShadowGroundA_4x8.png
+Resource Files/Images/mipmaps/CarShadowGroundA_2x4.png
+Resource Files/Images/mipmaps/CarShadowGroundA_1x2.png
+Resource Files/Images/mipmaps/CarShadowGroundA_1x1.png
+Resource Files/Images/DefaultBackground.png
+Resource Files/Images/DefaultTextureImage.png
+Resource Files/Images/left_line.png
+Resource Files/Images/right_line.png
+Resource Files/Images/Speed_Bg.png
+Resource Files/Images/TachSpeed_Bg.png
+Resource Files/Images/进度条_Bg.png
+Resource Files/Images/进度条_Fg.png
+Resource Files/Images/km_h.png
+Resource Files/Images/rpm.png
+Resource Files/Images/backgrand.png
+Resource Files/Images/0.png
+Resource Files/Images/1.png
+Resource Files/Images/2.png
+Resource Files/Images/3.png
+Resource Files/Images/4.png
+Resource Files/Images/5.png
+Resource Files/Images/6.png
+Resource Files/Images/7.png
+Resource Files/Images/8.png
+Resource Files/Images/9.png
+Resource Files/Images/点.png
+Resource Files/Images/360Car_Tire.png
+Resource Files/Images/360Car_Wheel.png
+Resource Files/Images/CarBodyShape.png
+Resource Files/Images/CarShadowGroundA.png
+Resource Files/Fonts/ARLRDBD.TTF
+Resource Files/Fonts/arial.ttf
+Resource Files/Fonts/AGENCYR.TTF
+Textures/DefaultBackground
+Textures/Default Texture
+Textures/Default Cube Map Texture
+Textures/left_line
+Textures/right_line
+Textures/Speed_Bg
+Textures/TachSpeed_Bg
+Textures/进度条_Bg
+Textures/进度条_Fg
+Textures/进度条_Bg_1
+Textures/Speed_Bg_1
+Textures/进度条_Bg_2
+Textures/TachSpeed_Bg_1
+Textures/km_h
+Textures/rpm
+Textures/0
+Textures/1
+Textures/2
+Textures/3
+Textures/4
+Textures/5
+Textures/6
+Textures/7
+Textures/8
+Textures/9
+Textures/点
+Textures/Render Target Texture
+Textures/Render Target Texture_1
+Textures/CarShadowGroundA
+Textures/360Car_Wheel
+Textures/360Car_Tire
+Textures/CarBodyShape
+Styles/Text Block 2D Style
+State Managers/Stack Layout 2D State Manager
+State Managers/SpeedValue State Manager
+State Managers/TacheValue State Manager
+Font Families/Arial Rounded MT Bold
+Font Families/Arial
+Font Families/Agency FB
+/gauge

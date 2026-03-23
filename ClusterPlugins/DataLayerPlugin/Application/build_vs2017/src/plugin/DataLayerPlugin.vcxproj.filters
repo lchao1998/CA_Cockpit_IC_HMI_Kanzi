@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\datalayerplugin.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\datalayerplugin_module.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\Model\DataLayerCache.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\Model\DataLayerModel.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\Model\DataLayerModelDefine.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_adas.cpp">
+      <Filter>SharedMemory</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_common.cpp">
+      <Filter>SharedMemory</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_gauge.cpp">
+      <Filter>SharedMemory</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_interaction_status.cpp">
+      <Filter>SharedMemory</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_telltale.cpp">
+      <Filter>SharedMemory</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_tripcomputer.cpp">
+      <Filter>SharedMemory</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_warning.cpp">
+      <Filter>SharedMemory</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\Simulate\SimulateData.cpp">
+      <Filter>Simulate</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\datalayerplugin.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\datalayerplugin_module.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\Common\CommonDefine.hpp">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\Model\DataLayerCache.hpp">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\Model\DataLayerModel.hpp">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\Model\DataLayerModelDefine.hpp">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sharedmemory.hpp">
+      <Filter>SharedMemory</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_adas.hpp">
+      <Filter>SharedMemory</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_common.hpp">
+      <Filter>SharedMemory</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_gauge.hpp">
+      <Filter>SharedMemory</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_interaction_status.hpp">
+      <Filter>SharedMemory</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_telltale.hpp">
+      <Filter>SharedMemory</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_tripcomputer.hpp">
+      <Filter>SharedMemory</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\SharedMemory\sm_warning.hpp">
+      <Filter>SharedMemory</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\Simulate\SimulateData.hpp">
+      <Filter>Simulate</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\src\plugin\src\datalayerplugin.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Common">
+      <UniqueIdentifier>{640C78F3-D342-34E9-AE3C-A9A6F445E4FC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{ECD05AAD-7DBE-3CF0-BB1F-3329498A3CB3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Model">
+      <UniqueIdentifier>{D6FDEFC4-A691-3755-A122-65BBFA48C4E0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SharedMemory">
+      <UniqueIdentifier>{34280D15-43F1-35E6-B374-93C7CD84C17E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Simulate">
+      <UniqueIdentifier>{C5BDBB1D-2CDC-3E78-8670-0D0C6380B359}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{7D366B6E-D000-3F69-84D8-A2C57AB4C6BF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

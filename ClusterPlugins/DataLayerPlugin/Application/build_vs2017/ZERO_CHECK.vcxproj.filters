@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\zl-longchao\CA_Cockpit_IC_HMI_Kanzi7.11\ClusterPlugins\DataLayerPlugin\Application\build_vs2017\CMakeFiles\cf7e76334d5eac192f385dd455f41255\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{1D86994D-1274-3B49-8678-6E9010A321C4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

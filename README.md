@@ -1,0 +1,2 @@
+# CA_Cockpit_IC_HMI_Kanzi
+一个Kanzi的实现的仪表项目
